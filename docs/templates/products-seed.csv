@@ -1,0 +1,10 @@
+product_id,slug,status,name_ar,name_en,category_ar,short_description_ar,offer_id,offer_label_ar,quantity,price_mad,compare_at_mad,is_visible_on_product,is_checkout_upsell,is_primary
+coming_soon_1,coming-soon-1,coming_soon,منتج عناية مختار قريباً,Coming Soon Product 1,العناية,كنحضرو لك اختيار جديد بمعايير أسيـل للجمال.,default_1,قطعة واحدة - تجربة,1,199,,false,false,false
+coming_soon_1,coming-soon-1,coming_soon,منتج عناية مختار قريباً,Coming Soon Product 1,العناية,كنحضرو لك اختيار جديد بمعايير أسيـل للجمال.,default_2,قطعتان - قيمة أفضل,2,279,,false,false,false
+coming_soon_1,coming-soon-1,coming_soon,منتج عناية مختار قريباً,Coming Soon Product 1,العناية,كنحضرو لك اختيار جديد بمعايير أسيـل للجمال.,default_3,ثلاث قطع - التوفير الأعلى,3,349,,false,false,true
+coming_soon_2,coming-soon-2,coming_soon,منتج تجميل مميز قريباً,Coming Soon Product 2,الجمال,منتج جديد غادي يتضاف من بعد ما نعتمدو المعلومات والصور.,default_1,قطعة واحدة - تجربة,1,199,,false,false,false
+coming_soon_2,coming-soon-2,coming_soon,منتج تجميل مميز قريباً,Coming Soon Product 2,الجمال,منتج جديد غادي يتضاف من بعد ما نعتمدو المعلومات والصور.,default_2,قطعتان - قيمة أفضل,2,279,,false,false,false
+coming_soon_2,coming-soon-2,coming_soon,منتج تجميل مميز قريباً,Coming Soon Product 2,الجمال,منتج جديد غادي يتضاف من بعد ما نعتمدو المعلومات والصور.,default_3,ثلاث قطع - التوفير الأعلى,3,349,,false,false,true
+coming_soon_3,coming-soon-3,coming_soon,اختيار جديد للجمال قريباً,Coming Soon Product 3,الجمال,مساحة مخصصة لمنتج ثالث من اختيارات أسيـل للجمال.,default_1,قطعة واحدة - تجربة,1,199,,false,false,false
+coming_soon_3,coming-soon-3,coming_soon,اختيار جديد للجمال قريباً,Coming Soon Product 3,الجمال,مساحة مخصصة لمنتج ثالث من اختيارات أسيـل للجمال.,default_2,قطعتان - قيمة أفضل,2,279,,false,false,false
+coming_soon_3,coming-soon-3,coming_soon,اختيار جديد للجمال قريباً,Coming Soon Product 3,الجمال,مساحة مخصصة لمنتج ثالث من اختيارات أسيـل للجمال.,default_3,ثلاث قطع - التوفير الأعلى,3,349,,false,false,true
